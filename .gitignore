@@ -1,0 +1,8 @@
+refsrc/
+backup/
+dist/
+*.assets
+*.resS
+*.resource
+build/
+__pycache__/
